@@ -52,5 +52,4 @@ A comprehensive Numerical Methods project (Chapter 6) covering first-order finit
    - `codes/numerical_differentiation.m` — First-order finite differences (forward, backward, centered) with error analysis
    - `codes/richardson_two_step.m` — Two-step Richardson extrapolation comparison
    - `codes/richardson_table.m` — Richardson extrapolation table for x^cos(x)
-1. **Lecture Presentation** (`Numerical_Differentiation_Chapter_6.pptx`)
-2. **MATLAB Source Codes** (`codes/numerical_differentiation.m`)
+  
