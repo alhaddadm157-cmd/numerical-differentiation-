@@ -14,9 +14,9 @@ A comprehensive Numerical Methods project (Chapter 6) covering first-order finit
 | 6 | أبانوب مراد كرم |
 | 7 | إبراهيم محمد عبدالحميد شحاتة |
 | 8 | وسيم السيد السنهوري |
+| 9 | محمد عبدالرؤوف محسب |
 
 ## Key Formulas & Relations
-
 ### 1. First-Order Finite Differences
 - **Forward Difference** — Error O(h):
   f'(x) ≈ [ f(x + h) - f(x) ] / h
