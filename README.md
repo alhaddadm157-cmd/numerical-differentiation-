@@ -21,7 +21,7 @@ A comprehensive Numerical Methods project (Chapter 6) covering first-order finit
 - **Forward Difference** — Error O(h):
   f'(x) ≈ [ f(x + h) - f(x) ] / h
 
-- **Backward Difference** — Error O(h):
+- **Backward Difference** — Error O(h): 
   f'(x) ≈ [ f(x) - f(x - h) ] / h
 
 - **Centered Difference** — Error O(h²):
